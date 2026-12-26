@@ -3,7 +3,7 @@
 Welcome to my personal portfolio website! This portfolio showcases my skills, data analytics projects, technical expertise, and professional background as a **B.Tech Computer Science undergraduate specializing in AI & ML (2027)** with a strong interest in Data Analytics and Business Intelligence.
 
 ## 🚀 Live Portfolio
-🔗 [View My Portfolio](https://teal-biscuit-5059ac.netlify.app)
+🔗 [View My Portfolio](https://github.com/saurabh639-byte/My-Portfolio-Website)
 
 ## 👨‍💻 About Me
 
