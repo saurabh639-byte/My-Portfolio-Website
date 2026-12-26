@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Saurabh Kushwaha – Data Analyst | Business Intelligence. SQL, Python, Excel, Power BI and Tableau." />
+  <meta name="keywords" content="Saurabh Kushwaha, Data Analyst, Business Intelligence, Power BI, SQL" />
+  <meta property="og:title" content="Saurabh Kushwaha | Data Analyst" />
+  <meta property="og:description" content="Data Analyst and BI portfolio." />
+  <title>Saurabh Kushwaha | Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-bracket">&lt;</span>SK<span class="brand-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <a href="resume.pdf" download class="btn-resume">
+        <i class="fas fa-download"></i> Resume
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section id="hero" class="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-greeting reveal-up">Hello, I'm</p>
+      <h1 class="hero-name reveal-up delay-1">Saurabh<br/><span class="gradient-text">Kushwaha</span></h1>
+      <div class="hero-title reveal-up delay-2">
+        <span class="static-text">I'm a </span>
+       <span class="typed-text" id="typedText">Data Analyst</span><span class="cursor-blink">.</span>
+      </div>
+      <p class="hero-tagline reveal-up delay-3">
+        Turning raw data into <em>clear dashboards</em> and <em>business insights</em>
+      </p>
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Contact Me</span>
+        </a>
+        <a href="resume.pdf" target="_blank" class="btn btn-outline"><span>View Resume</span></a>
+        <a href="https://github.com/saurabh639-byte" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i><span>GitHub</span></a>
+      </div>
+      <div class="hero-stats reveal-up delay-5">
+        <div class="stat"><span class="stat-num" data-target="340">0</span><span>K+</span><p>Records Analyzed</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="230">0</span><span>+</span><p>DSA Problems</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="4">0</span><p>Certifications</p></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-tag reveal-up">About Me</div>
+      <div class="about-grid">
+        <div class="about-visual reveal-left">
+          <div class="about-card-wrapper">
+            <div class="about-avatar-ring">
+              <div class="avatar-inner">
+                <i class="fas fa-user-astronaut"></i>
+              </div>
+            </div>
+            <div class="about-info-chips">
+              <div class="chip chip-1"><i class="fas fa-map-marker-alt"></i> Bhopal, India</div>
+              <div class="chip chip-2"><i class="fas fa-graduation-cap"></i> AIML, 2023–27</div>
+              <div class="chip chip-3"><i class="fas fa-star"></i> CGPA: 7.87</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <h2 class="section-heading">Who Am I?</h2>
+          <p class="about-intro">
+            I'm a <strong>B.Tech CSE (AIML)</strong> undergraduate at Bansal Institute of Science &amp; Technology, Bhopal, seeking a <strong>Data Analyst or Business Intelligence</strong> role.
+          </p>
+          <p>Skilled in SQL, Python, Excel, Power BI and Tableau, with experience in data cleaning, EDA, dashboard development and KPI reporting through a virtual internship and projects.</p>
+          <div class="about-highlights">
+            <div class="highlight-item"><div class="highlight-icon"><i class="fas fa-database"></i></div><div><strong>SQL &amp; Python</strong><p>Data cleaning, EDA, CTEs, window functions</p></div></div>
+            <div class="highlight-item"><div class="highlight-icon"><i class="fas fa-chart-column"></i></div><div><strong>Business Intelligence</strong><p>Power BI, Tableau, Excel dashboards</p></div></div>
+            <div class="highlight-item"><div class="highlight-icon"><i class="fas fa-flask"></i></div><div><strong>Experiment Analysis</strong><p>KPIs, A/B testing, statistical significance</p></div></div>
+          </div>
+          <div class="about-cta">
+            <a href="#projects" class="btn btn-primary"><span>Explore Projects</span><i class="fas fa-rocket"></i></a>
+            <a href="mailto:kushwahasaurabh639@gmail.com" class="btn btn-ghost"><i class="fas fa-envelope"></i><span>Email Me</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-tag reveal-up">Tech Stack</div>
+      <h2 class="section-heading center reveal-up">Skills &amp; Tools</h2>
+      <p class="section-sub center reveal-up">Technologies I work with to build impactful solutions</p>
+
+      <div class="skills-grid">
+<div class="skill-category reveal-up"><div class="cat-header"><div class="cat-icon"><i class="fas fa-terminal"></i></div><h3>Programming</h3></div><div class="skill-pills"><div class="skill-pill">Python</div><div class="skill-pill">SQL</div></div></div>
+<div class="skill-category reveal-up"><div class="cat-header"><div class="cat-icon"><i class="fas fa-cubes"></i></div><h3>Python Libraries</h3></div><div class="skill-pills"><div class="skill-pill">Pandas</div><div class="skill-pill">NumPy</div><div class="skill-pill">Matplotlib</div><div class="skill-pill">Seaborn</div></div></div>
+<div class="skill-category reveal-up"><div class="cat-header"><div class="cat-icon"><i class="fas fa-magnifying-glass-chart"></i></div><h3>Data Analytics</h3></div><div class="skill-pills"><div class="skill-pill">Data Cleaning</div><div class="skill-pill">Data Transformation</div><div class="skill-pill">EDA</div><div class="skill-pill">KPI Analysis</div><div class="skill-pill">Data Visualization</div></div></div>
+<div class="skill-category reveal-up"><div class="cat-header"><div class="cat-icon"><i class="fas fa-database"></i></div><h3>SQL &amp; Database</h3></div><div class="skill-pills"><div class="skill-pill">MySQL</div><div class="skill-pill">Joins</div><div class="skill-pill">Subqueries</div><div class="skill-pill">Aggregations</div><div class="skill-pill">CTEs</div><div class="skill-pill">Window Functions</div></div></div>
+<div class="skill-category reveal-up"><div class="cat-header"><div class="cat-icon"><i class="fas fa-chart-pie"></i></div><h3>Business Intelligence</h3></div><div class="skill-pills"><div class="skill-pill">Power BI</div><div class="skill-pill">DAX</div><div class="skill-pill">Power Query</div><div class="skill-pill">Data Modeling</div><div class="skill-pill">Tableau</div><div class="skill-pill">Excel</div></div></div>
+<div class="skill-category reveal-up"><div class="cat-header"><div class="cat-icon"><i class="fas fa-tools"></i></div><h3>Tools</h3></div><div class="skill-pills"><div class="skill-pill">Jupyter Notebook</div><div class="skill-pill">Google Colab</div><div class="skill-pill">Git</div><div class="skill-pill">GitHub</div></div></div>
+</div>
+    </div>
+  </section>
+
+  <section id="experience" class="section education">
+    <div class="container">
+      <h2 class="section-heading center reveal-up">Internship Experience</h2>
+      <div class="edu-timeline"><div class="edu-item reveal-left"><div class="edu-year">3 Months</div><div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-briefcase"></i></div>
+        <div class="edu-info"><h3>Data Analytics Virtual Intern</h3><p class="edu-place">SmartBridge</p>
+          <ul class="project-features" style="display:block">
+            <li>Analyzed datasets using SQL and Python to identify trends and business insights.</li>
+            <li>Performed data cleaning, data transformation and exploratory data analysis.</li>
+            <li>Developed interactive Power BI dashboards and KPI reports.</li>
+            <li>Presented findings through visual reports to support data-driven decisions.</li>
+          </ul></div></div></div></div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-tag reveal-up">Work</div>
+      <h2 class="section-heading center reveal-up">Featured Projects</h2>
+      <p class="section-sub center reveal-up">Data analytics, business intelligence and machine learning work</p>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="data">Data Analytics</button>
+        <button class="filter-btn" data-filter="ml">ML / AI</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card featured reveal-up" data-category="data">
+          <div class="project-badge">⭐Featured</div><br>
+          <div class="project-header"><div class="project-icon"><i class="fas fa-plane"></i></div></div>
+          <h3 class="project-title">Airline Flight Delays &amp; On-Time Performance Analysis</h3>
+          <ul class="project-features" style="display:block"><li><i class="fas fa-check"></i> Cleaned and preprocessed airline flight performance data.</li><li><i class="fas fa-check"></i> Validated data in MySQL; analyzed delays, cancellations, diversions and on-time performance with SQL.</li><li><i class="fas fa-check"></i> Built Power BI dashboards: Executive Overview, Delay Analysis, Airport Performance.</li><li><i class="fas fa-check"></i> Identified major delay patterns, contributing factors and improvement opportunities.</li></ul>
+          <div class="project-stack"><span>Python</span><span>Pandas</span><span>MySQL</span><span>Power BI</span></div>
+          <div class="project-links"><a href="https://github.com/saurabh639-byte" target="_blank" class="btn-proj btn-proj-gh"><i class="fab fa-github"></i> GitHub</a></div>
+        </div>
+        <div class="project-card featured reveal-up" data-category="data">
+          <div class="project-badge">⭐Featured</div><br>
+          <div class="project-header"><div class="project-icon"><i class="fas fa-moon"></i></div></div>
+          <h3 class="project-title">Zippto Night Owl – Business Analytics &amp; Experiment Analysis</h3>
+          <ul class="project-features" style="display:block"><li><i class="fas fa-check"></i> Cleaned 340K+ raw order records, removing 3,702 duplicates and 900 test orders (335,647 final).</li><li><i class="fas fa-check"></i> Integrated order, customer, rider, store and experiment datasets.</li><li><i class="fas fa-check"></i> Compared night vs day on AOV, delivery time, repeat rate and contribution after fixed costs.</li><li><i class="fas fa-check"></i> A/B test: 15.22% increase in night orders per user in the treatment group; assessed significance of GMV impact.</li><li><i class="fas fa-check"></i> Built a Power BI dashboard for operational trends and profitability.</li></ul>
+          <div class="project-stack"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Power BI</span><span>Statistics</span></div>
+          <div class="project-links"><a href="https://github.com/saurabh639-byte" target="_blank" class="btn-proj btn-proj-gh"><i class="fab fa-github"></i> GitHub</a></div>
+        </div>
+        
+        <!-- Project 1: Health Risk - FEATURED -->
+        <div class="project-card reveal-up delay-1" data-category="fullstack">
+          
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
+            <div class="project-tags">
+              <span class="tag">Full Stack</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">ML</span>
+            </div>
+          </div>
+          <h3 class="project-title">Health Risk Prediction System</h3>
+          <p class="project-desc">
+            Developed a full-stack machine learning application for Diabetes and Heart Disease prediction.
+            Built REST APIs using FastAPI for real-time prediction and authentication.
+            Implemented user login and history tracking functionality.
+            Achieved approximately 85% prediction accuracy using optimized preprocessing techniques.
+            Deployed frontend on Netlify and backend on Render.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check"></i> User Auth with JWT</li>
+            <li><i class="fas fa-check"></i> ML Prediction Engine</li>
+            <li><i class="fas fa-check"></i> Dashboard & History</li>
+            <li><i class="fas fa-check"></i> REST API (FastAPI)</li>
+          </ul>
+          <div class="project-stack">
+            <span>Python</span><span>FastAPI</span><span>HTML/CSS/JS</span><span>MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/saurabhkushwaha21" target="_blank" class="btn-proj btn-proj-gh">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://ai-based-health-risk-prediction.netlify.app/" class="btn-proj btn-proj-live">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+          </div>
+        </div>
+        <!-- Project 1: Rural delivery System - FEATURED -->
+        <div class="project-card reveal-up delay-1" data-category="fullstack">
+          
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-truck"></i></div>
+            <div class="project-tags">
+              <span class="tag">Full Stack</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">ML</span>
+            </div>
+          </div>
+          <h3 class="project-title">AI-Based Rural Delivery Management System</h3>
+          <p class="project-desc">
+            Developed frontend interfaces using HTML, CSS, and JavaScript.
+            Built backend APIs using FastAPI and Python.
+            Integrated frontend and backend using REST APIs.
+            Designed MySQL database for customer and delivery management.
+            Implemented demand prediction and route optimization features.
+          </p>
+          <ul class="project-features">
+            <li><i class="fas fa-check"></i> User Auth with JWT</li>
+            <li><i class="fas fa-check"></i> ML demand Prediction</li>
+            <li><i class="fas fa-check"></i> Dashboard & History</li>
+            <li><i class="fas fa-check"></i> REST API (FastAPI)</li>
+          </ul>
+          <div class="project-stack">
+            <span>Python</span><span>FastAPI</span><span>HTML/CSS/JS</span><span>MySQL</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/saurabhkushwaha21" target="_blank" class="btn-proj btn-proj-gh">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://ai-based-rural-delivery-management.netlify.app" class="btn-proj btn-proj-live">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: Sentiment Analysis -->
+        <div class="project-card reveal-up delay-2" data-category="ml">
+          <div class="project-header">
+            <div class="project-icon"><i class="fas fa-comment-dots"></i></div>
+            <div class="project-tags">
+              <span class="tag">ML</span>
+              <span class="tag">NLP</span>
+            </div>
+          </div>
+          <h3 class="project-title">Sentiment Analysis</h3>
+          <p class="project-desc">
+           Developed a real-time sentiment classification system using TF-IDF vectorization and Logistic Regression.
+          Achieved 90% accuracy through optimized text preprocessing and feature extraction.
+          Built an interactive Streamlit interface for live text analysis and sentiment visualization.
+          Implemented positive, negative, and neutral sentiment prediction for user input.
+          </p>
+          <div class="project-stack">
+            <span>Python</span><span>Scikit-learn</span><span>TF-IDF</span><span>Streamlit</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/saurabhkushwaha21" target="_blank" class="btn-proj btn-proj-gh">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://santimentanalysis-bc48wtdsvh7aqsopt9owv9.streamlit.app/" class="btn-proj btn-proj-live">
+              <i class="fas fa-external-link-alt"></i> Demo
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GitHub Repos -->
+      <div class="github-section reveal-up">
+        <h3><i class="fab fa-github"></i> GitHub Activity</h3>
+        <div class="repos-grid" id="reposGrid">
+          <div class="repos-loading">
+            <div class="loading-dot"></div>
+            <div class="loading-dot"></div>
+            <div class="loading-dot"></div>
+          </div>
+        </div>
+        <a href="https://github.com/saurabh639-byte" target="_blank" class="btn btn-outline mt-2">
+          View All Repositories <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ░░ EDUCATION ░░ -->
+  <section id="education" class="section education">
+    <div class="container">
+      <div class="section-tag reveal-up">Background</div>
+      <h2 class="section-heading center reveal-up">Education</h2>
+
+      <div class="edu-timeline">
+
+        <div class="edu-item reveal-left delay-1">
+          <div class="edu-year">2023–2027</div>
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fas fa-university"></i></div>
+            <div class="edu-info">
+              <h3>B.Tech – Computer Science and Engineering (AIML)</h3>
+              <p class="edu-place">Bansal Institute of Science & Technology, Bhopal</p>
+              <div class="edu-meta">
+                <span class="edu-badge">CGPA: 7.87 (up to 6th Sem)</span>
+                <span class="edu-status ongoing">Ongoing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-item reveal-right delay-2">
+          <div class="edu-year">2022–2023</div>
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fas fa-school"></i></div>
+            <div class="edu-info">
+              <h3>Class XII – PCM</h3>
+              <p class="edu-place">Govt. Higher Secondary School, Khajuraho (MP Board)</p>
+              <div class="edu-meta">
+                <span class="edu-badge">86.60%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-item reveal-left delay-3">
+          <div class="edu-year">2020–2021</div>
+          <div class="edu-card">
+            <div class="edu-icon"><i class="fas fa-book"></i></div>
+            <div class="edu-info">
+              <h3>Class X</h3>
+              <p class="edu-place">Govt. Higher Secondary School, Khajuraho (MP Board)</p>
+              <div class="edu-meta">
+                <span class="edu-badge">81.50%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CERTIFICATIONS & ACHIEVEMENTS ░░ -->
+  <section id="certifications" class="section certifications">
+    <div class="container">
+      <div class="section-tag reveal-up">Credentials</div>
+      <h2 class="section-heading center reveal-up">Certifications &amp; Achievements</h2>
+
+      <div class="cert-achieve-grid">
+
+        <div class="cert-col reveal-left">
+          <h3 class="col-heading"><i class="fas fa-certificate"></i> Certifications</h3>
+          <div class="cert-cards">
+<div class="cert-card"><div class="cert-logo"><i class="fab fa-python"></i></div><div class="cert-info"><h4>Python Programming</h4><p>Finessefleet Foundation</p></div></div>
+<div class="cert-card"><div class="cert-logo"><i class="fas fa-database"></i></div><div class="cert-info"><h4>SQL</h4><p>HackerRank</p></div></div>
+<div class="cert-card"><div class="cert-logo"><i class="fas fa-chart-pie"></i></div><div class="cert-info"><h4>Power BI Fundamentals</h4><p>Skills Course</p></div></div>
+<div class="cert-card"><div class="cert-logo"><i class="fas fa-robot"></i></div><div class="cert-info"><h4>Basic Machine Learning</h4><p>Coding Ninjas</p></div></div>
+</div>
+        </div>
+
+        <div class="achieve-col reveal-right">
+          <h3 class="col-heading"><i class="fas fa-trophy"></i> Achievements</h3>
+          <div class="achieve-list">
+<div class="achieve-item"><div class="achieve-icon"><i class="fas fa-code"></i></div><div class="achieve-info"><h4>230+ DSA Problems</h4><p>Solved on LeetCode and other coding platforms</p></div></div>
+<div class="achieve-item"><div class="achieve-icon"><i class="fas fa-lightbulb"></i></div><div class="achieve-info"><h4>Smart India Hackathon</h4><p>Participant</p></div></div>
+<div class="achieve-item"><div class="achieve-icon"><i class="fas fa-laptop-code"></i></div><div class="achieve-info"><h4>BGI Hackathon 2026</h4><p>Participated in a national-level hackathon</p></div></div>
+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-tag reveal-up">Get In Touch</div>
+      <h2 class="section-heading center reveal-up">Let's Connect</h2>
+      <p class="section-sub center reveal-up">Have a project in mind or just want to say hi? My inbox is always open.</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-info reveal-left">
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <p class="label">Email</p>
+              <a href="mailto:kushwahasaurabh639@gmail.com">kushwahasaurabh639@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <p class="label">Phone</p>
+              <a href="tel:+918871044922">+91-8871044922</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <p class="label">Location</p>
+              <span>Bhopal, Madhya Pradesh, India</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/saurabh639-byte" target="_blank" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/saurabh-kushwaha-8b7a56293" target="_blank" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:kushwahasaurabh639@gmail.com" class="social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+          <form class="contact-form reveal-right" id="contactForm" novalidate>
+
+      <div class="form-group">
+      <input type="text" id="formName" name="name" placeholder=" " required />
+      <label for="formName">Your Name</label>
+      </div>
+
+    <div class="form-group">
+      <input type="email" id="formEmail" name="email" placeholder=" " required />
+      <label for="formEmail">Email Address</label>
+    </div>
+
+    <div class="form-group">
+      <input type="text" id="formSubject" name="subject" placeholder=" " />
+      <label for="formSubject">Subject</label>
+    </div>
+
+    <div class="form-group">
+      <textarea id="formMessage" name="message" rows="5" placeholder=" " required></textarea>
+      <label for="formMessage">Your Message</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary full-width">
+      <span>Send Message</span>
+    </button>
+
+  </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-bracket">&lt;</span>SK<span class="brand-bracket">/&gt;</span>
+          <p>Turning data into decisions.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://github.com/saurabh639-byte" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/saurabh-kushwaha-8b7a56293" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Saurabh Kushwaha. Designed &amp; Built with <span class="heart">♥</span></p>
+        <p class="footer-tech">HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+    emailjs.init("InCkHORRkk7COE18O");
+    })();
+</script>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  emailjs.sendForm("service_2h3ix6n", "template_zdnj06l", this)
+    .then(function() {
+      alert("Message sent successfully!");
+    }, function(error) {
+      alert("Failed to send message: " + error.text);
+    });
+});
+</script>
+</body>
+</html>
